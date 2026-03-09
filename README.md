@@ -22,4 +22,4 @@
 
 ## 📫 Connect With Me
 - LinkedIn : https://www.linkedin.com/in/bhagyajyoti9443/
-- GitHub   : https://github.com/bhagyajyoti9443/
+- GitHub   : https://github.com/bhagyajyoti9443

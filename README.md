@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi 👋 I'm Bhagyajyoti
 
-<!--
-**bhagyajyoti9443/bhagyajyoti9443** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👩‍💻 About Me
+- DevOps Engineer
+- Working with AWS, Docker, Kubernetes
+- Interested in Cloud and Automation
+- Learning CI/CD pipelines
 
-Here are some ideas to get you started:
+## 🚀 Tech Stack
+- AWS
+- Docker
+- Kubernetes
+- Jenkins
+- Git & GitHub
+- Linux
+- Terraform
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 My Projects
+- CI/CD Pipeline for Spring Boot Application
+- AWS VPC Peering Project
+- Kubernetes Deployment Project
+
+## 📫 Connect With Me
+- LinkedIn : https://www.linkedin.com/in/bhagyajyoti9443/
+- GitHub   : https://github.com/bhagyajyoti9443/
